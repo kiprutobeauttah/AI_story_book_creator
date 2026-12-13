@@ -1,6 +1,4 @@
 
-# AI Storybook Creator
-## Beauttah
 
 A powerful AI-driven storybook generator built with **Next.js 15**, **Tailwind CSS**, and **OpenAI** APIs. It allows users to generate children’s stories and illustrations based on input like character names, themes, and age groups.
 
