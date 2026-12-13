@@ -216,22 +216,6 @@ Contributions, issues and feature requests are welcome!
 
 ---
 
-##  Maintainer
 
-**Author**: Beauttah
-**Email**: [kiprutobeauttah@gmail.com](mailto:kiprutobeauttah@gmail.com)
-
----
-
-## Notes
-
-* You’re using **PNPM** with a lock file (`pnpm-lock.yaml`)
-* Consider adding:
-
-  * Story export as PDF
-  * Voice narration
-  * Multi-language support
-
----
 
 
